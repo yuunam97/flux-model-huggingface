@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+.venv/
+.ruff_cache/
+.env
+
+outputs/
+generate.log
+output.png
+
+.python-version
